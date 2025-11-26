@@ -1,0 +1,22 @@
+column,dtype,n_missing,n_unique
+Field of Study,object,1,10
+Current Occupation,object,4,10
+Age,float64,4,40
+Gender,object,7,2
+Years of Experience,float64,2,40
+Education Level,object,6,4
+Industry Growth Rate,object,5,3
+Job Satisfaction,float64,2,10
+Work-Life Balance,float64,3,10
+Job Opportunities,float64,7,100
+Salary,object,6,4930
+Job Security,float64,4,10
+Career Change Interest,object,5,3
+Skills Gap,float64,5,10
+Certifications,object,5,3
+Freelancing Experience,float64,6,2
+Geographic Mobility,object,4,3
+Professional Networks,float64,6,10
+Career Change Events,float64,2,3
+Technology Adoption,float64,4,10
+Likely to Change Occupation,float64,1,2
